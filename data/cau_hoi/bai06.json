@@ -1,0 +1,332 @@
+[
+  {
+    "muc": 1,
+    "cau_hoi": "Điền vào chỗ trống: 你的手机号是＿＿？ (Số điện thoại của bạn là bao nhiêu?)",
+    "dap_an": [
+      "多少",
+      "哪儿",
+      "谁",
+      "怎么"
+    ],
+    "giai_thich": "多少 dùng để hỏi số, ví dụ số điện thoại: 你的手机号是多少？"
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Khi đọc số điện thoại, chữ số 1 đọc là gì?",
+    "dap_an": [
+      "yāo",
+      "yī",
+      "yí",
+      "yǐ"
+    ],
+    "giai_thich": "Số điện thoại đọc từng chữ số một và số 1 đọc thành yāo để không nhầm với số 7 (qī)."
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Ngày nay người ta đôi khi dùng 电话 để chỉ vật gì?",
+    "dap_an": [
+      "手机",
+      "电脑",
+      "超市",
+      "出租车"
+    ],
+    "giai_thich": "Sách ghi chú: 现在人们有时也用“电话”指代“手机”."
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Theo bài khóa 1, 李文 hỏi 白家月 điều gì?",
+    "dap_an": [
+      "Số điện thoại di động",
+      "Ngày sinh",
+      "Tên họ",
+      "Địa chỉ nhà"
+    ],
+    "giai_thich": "Câu đầu bài khóa: 家月，你的手机号是多少？"
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Điền vào chỗ trống: 明天你去＿＿？ (Ngày mai bạn đi đâu?)",
+    "dap_an": [
+      "哪儿",
+      "什么",
+      "谁",
+      "几"
+    ],
+    "giai_thich": "哪儿 hỏi nơi chốn và đứng sau 去: 你去哪儿？"
+  },
+  {
+    "muc": 3,
+    "cau_hoi": "Điền vào chỗ trống: 星期天我们去＿＿吃晚饭？ (Chủ nhật chúng ta đi đâu ăn tối?)",
+    "dap_an": [
+      "哪儿",
+      "怎么",
+      "什么",
+      "几"
+    ],
+    "giai_thich": "去 + 哪儿 hỏi địa điểm, rồi mới đến động từ chỉ mục đích: 去哪儿吃晚饭."
+  },
+  {
+    "muc": 3,
+    "cau_hoi": "Điền vào chỗ trống: 你去超市买＿＿？ (Bạn đến siêu thị mua gì?)",
+    "dap_an": [
+      "什么",
+      "怎么",
+      "哪儿",
+      "谁"
+    ],
+    "giai_thich": "什么 hỏi sự vật và đứng ở vị trí của tân ngữ sau 买."
+  },
+  {
+    "muc": 3,
+    "cau_hoi": "Điền vào chỗ trống: 你＿＿去超市？ (Bạn đến siêu thị bằng cách nào?)",
+    "dap_an": [
+      "怎么",
+      "什么",
+      "哪儿",
+      "谁"
+    ],
+    "giai_thich": "怎么 đặt trước động từ để hỏi cách thức, phương tiện: 你怎么去超市？"
+  },
+  {
+    "muc": 3,
+    "cau_hoi": "Câu 你怎么去超市？ có nghĩa là gì?",
+    "dap_an": [
+      "Bạn đi siêu thị bằng cách nào?",
+      "Bạn đi siêu thị làm gì?",
+      "Bạn đi siêu thị khi nào?",
+      "Bạn đi siêu thị với ai?"
+    ],
+    "giai_thich": "怎么 + động từ hỏi cách thức, phương tiện, không hỏi mục đích."
+  },
+  {
+    "muc": 3,
+    "cau_hoi": "Câu trả lời nào phù hợp với câu hỏi 你怎么去超市？",
+    "dap_an": [
+      "我坐出租车去。",
+      "我明天去。",
+      "我想买牛奶。",
+      "我是学生。"
+    ],
+    "giai_thich": "怎么 hỏi cách thức nên trả lời bằng phương tiện: 坐出租车去."
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Điền vào chỗ trống: 我＿＿去超市买东西。 (Tôi muốn đi siêu thị mua đồ.)",
+    "dap_an": [
+      "想",
+      "吗",
+      "呢",
+      "们"
+    ],
+    "giai_thich": "想 đặt trước động từ để biểu thị mong muốn, dự định: 想去."
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Điền vào chỗ trống: 我想吃米饭，＿＿想吃包子。 (không muốn ăn bánh bao)",
+    "dap_an": [
+      "不",
+      "吗",
+      "呢",
+      "们"
+    ],
+    "giai_thich": "Phủ định của 想 là 不想: 不想吃包子."
+  },
+  {
+    "muc": 3,
+    "cau_hoi": "Câu nào có nghĩa “Tôi không muốn đi”?",
+    "dap_an": [
+      "我不想去。",
+      "我去不想。",
+      "我不去想。",
+      "不我想去。"
+    ],
+    "giai_thich": "不 đặt ngay trước 想: 不想 + động từ."
+  },
+  {
+    "muc": 3,
+    "cau_hoi": "Câu nào có nghĩa “Anh trai tôi không muốn nghỉ ngơi”?",
+    "dap_an": [
+      "我哥哥不想休息。",
+      "我哥哥休息不想。",
+      "我哥哥不休息想。",
+      "我不想哥哥休息。"
+    ],
+    "giai_thich": "Cấu trúc: chủ ngữ + 不想 + động từ."
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Điền vào chỗ trống: 我想去超市＿＿东西。 (mua đồ)",
+    "dap_an": [
+      "买",
+      "坐",
+      "去",
+      "是"
+    ],
+    "giai_thich": "Câu liên động chỉ mục đích: 去 + nơi chốn + động từ mục đích: 去超市买东西."
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Điền vào chỗ trống: 我想＿＿些牛奶。 (Tôi muốn mua một ít sữa.)",
+    "dap_an": [
+      "买",
+      "去",
+      "坐",
+      "是"
+    ],
+    "giai_thich": "买 là động từ “mua”, 些 là lượng từ đứng trước danh từ: 买些牛奶."
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Điền vào chỗ trống: 我们＿＿出租车去西安饭店。 (đi taxi)",
+    "dap_an": [
+      "坐",
+      "买",
+      "吃",
+      "想"
+    ],
+    "giai_thich": "坐 + phương tiện + 去 + nơi chốn: câu liên động chỉ phương thức."
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Điền vào chỗ trống: 我想吃＿＿。 (Tôi muốn ăn cơm.)",
+    "dap_an": [
+      "米饭",
+      "出租车",
+      "手机",
+      "超市"
+    ],
+    "giai_thich": "吃 đi với đồ ăn: 米饭 (cơm)."
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Điền vào chỗ trống: 这些包子非常＿＿。 (Những cái bánh bao này rất ngon.)",
+    "dap_an": [
+      "好吃",
+      "去",
+      "买",
+      "坐"
+    ],
+    "giai_thich": "非常 đứng trước tính từ. 好吃 là tính từ nghĩa là ngon."
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Điền vào chỗ trống: 我想买＿＿牛奶。 (một ít sữa)",
+    "dap_an": [
+      "些",
+      "口",
+      "岁",
+      "们"
+    ],
+    "giai_thich": "些 là lượng từ nghĩa “một ít, một vài”: 些 + danh từ."
+  },
+  {
+    "muc": 3,
+    "cau_hoi": "Câu nào có nghĩa “Tôi muốn đi siêu thị mua đồ”?",
+    "dap_an": [
+      "我想去超市买东西。",
+      "我想买东西去超市。",
+      "我超市想去买东西。",
+      "想我去超市买东西。"
+    ],
+    "giai_thich": "Câu liên động chỉ mục đích: hành động đi trước, hành động chỉ mục đích sau: 去超市 → 买东西."
+  },
+  {
+    "muc": 3,
+    "cau_hoi": "Câu nào có nghĩa “Chúng tôi đi taxi đến nhà hàng Tây An”?",
+    "dap_an": [
+      "我们坐出租车去西安饭店。",
+      "我们去坐出租车西安饭店。",
+      "我们坐去出租车西安饭店。",
+      "我们出租车坐去西安饭店。"
+    ],
+    "giai_thich": "Cấu trúc phương thức: 坐 + phương tiện + 去 + nơi chốn."
+  },
+  {
+    "muc": 3,
+    "cau_hoi": "Câu nào là câu liên động chỉ mục đích?",
+    "dap_an": [
+      "我去超市买东西。",
+      "我想吃米饭。",
+      "我的手机号是多少？",
+      "他是我哥哥。"
+    ],
+    "giai_thich": "Câu có hai động từ 去 … 买: đi đến một nơi để làm việc gì."
+  },
+  {
+    "muc": 3,
+    "cau_hoi": "Câu nào là câu liên động chỉ phương thức?",
+    "dap_an": [
+      "她坐出租车去超市。",
+      "她去超市买牛奶。",
+      "她想去超市。",
+      "她在超市。"
+    ],
+    "giai_thich": "Câu 坐出租车去超市 cho biết cách đi (đi bằng taxi)."
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Theo bài khóa 2, 白家月 muốn đi siêu thị vào lúc nào?",
+    "dap_an": [
+      "明天",
+      "今天",
+      "现在",
+      "星期天"
+    ],
+    "giai_thich": "Trần Thiên Trung hỏi: 明天你去哪儿？ và Bạch Gia Nguyệt đáp: 我想去超市买东西。"
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Theo bài khóa 2, 白家月 muốn mua gì?",
+    "dap_an": [
+      "牛奶",
+      "面条儿",
+      "饺子",
+      "米饭"
+    ],
+    "giai_thich": "Câu trả lời trong bài: 我想买些牛奶。"
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Theo bài khóa 3, cả nhà 王一雪 muốn đến nhà hàng Tây An để làm gì?",
+    "dap_an": [
+      "吃晚饭",
+      "吃早饭",
+      "吃午饭",
+      "买东西"
+    ],
+    "giai_thich": "Bài khóa có câu 星期天我们去哪儿吃晚饭？ và 我还想去西安饭店。"
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Theo bài khóa 3, 刘小明 không muốn ăn gì?",
+    "dap_an": [
+      "包子",
+      "米饭",
+      "面条儿",
+      "饺子"
+    ],
+    "giai_thich": "Câu trong bài: 我想吃米饭，不想吃包子。"
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Theo bài khóa 3, họ đi đến nhà hàng Tây An bằng cách nào?",
+    "dap_an": [
+      "Đi taxi",
+      "Đi bộ",
+      "Đi tàu",
+      "Đi xe buýt"
+    ],
+    "giai_thich": "刘明 nói: 坐出租车去。"
+  },
+  {
+    "muc": 3,
+    "cau_hoi": "Theo bài khóa 3, bánh bao ở nhà hàng Tây An thế nào?",
+    "dap_an": [
+      "Rất ngon",
+      "Không ngon",
+      "Rất đắt",
+      "Rất ít"
+    ],
+    "giai_thich": "刘小雪 nói: 那边的包子非常好吃。"
+  }
+]

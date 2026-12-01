@@ -1,0 +1,409 @@
+[
+  {
+    "muc": 1,
+    "cau_hoi": "Điền vào chỗ trống: 现在＿＿点？ (Bây giờ mấy giờ?)",
+    "dap_an": [
+      "几",
+      "什么",
+      "谁",
+      "哪"
+    ],
+    "giai_thich": "几 hỏi số lượng nhỏ, dùng để hỏi giờ: 现在几点？"
+  },
+  {
+    "muc": 1,
+    "cau_hoi": "9:00 đọc là gì?",
+    "dap_an": [
+      "九点",
+      "九分",
+      "九号",
+      "九岁"
+    ],
+    "giai_thich": "Giờ chẵn dùng 点: 九点."
+  },
+  {
+    "muc": 1,
+    "cau_hoi": "12:30 đọc là gì?",
+    "dap_an": [
+      "十二点半",
+      "十二点三",
+      "十点二十",
+      "二点十二"
+    ],
+    "giai_thich": "半 nghĩa là rưỡi, 12:30 đọc là 十二点半."
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "15:40 đọc là gì?",
+    "dap_an": [
+      "十五点四十",
+      "十五点十四",
+      "五点十五四十",
+      "十点五十四"
+    ],
+    "giai_thich": "Giờ + 点, phút + số: 十五点四十 (分 có thể bỏ)."
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "21:10 đọc là gì?",
+    "dap_an": [
+      "二十一点十分",
+      "二十一点十",
+      "二十点一十分",
+      "二十一分十点"
+    ],
+    "giai_thich": "Khi đúng 10 phút thì không được bỏ 分: 二十一点十分."
+  },
+  {
+    "muc": 3,
+    "cau_hoi": "22:05 đọc là gì?",
+    "dap_an": [
+      "二十二点零五",
+      "二十二点五",
+      "二十二点五十",
+      "二十点二十二五"
+    ],
+    "giai_thich": "Dưới 10 phút phải đọc 零: 二十二点零五."
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Điền vào chỗ trống: 妹妹＿＿有课。 (Em gái 2:00 có tiết, đồng hồ chỉ 2 giờ)",
+    "dap_an": [
+      "两点",
+      "二点",
+      "两个点",
+      "二个点"
+    ],
+    "giai_thich": "Khi nói giờ, số 2 dùng 两 trước 点: 两点, không nói 二点."
+  },
+  {
+    "muc": 3,
+    "cau_hoi": "Câu nào có nghĩa “Tôi tan làm lúc 6:30 tối”?",
+    "dap_an": [
+      "我晚上六点半下班。",
+      "我六点半晚上下班。",
+      "我下班晚上六点半。",
+      "晚上我下班六点半。"
+    ],
+    "giai_thich": "Từ chỉ thời gian đứng trước động từ: 晚上六点半 + 下班."
+  },
+  {
+    "muc": 3,
+    "cau_hoi": "Câu nào có nghĩa “Tôi có tiết lúc 10:10 sáng”?",
+    "dap_an": [
+      "我上午十点十分有课。",
+      "我有课上午十点十分。",
+      "上午我有十点十分课。",
+      "我十点十分上午有课。"
+    ],
+    "giai_thich": "Thứ tự: buổi + giờ + động từ. 上午 đứng trước 十点十分."
+  },
+  {
+    "muc": 3,
+    "cau_hoi": "Câu nào đúng ngữ pháp: “Cô ấy lên lớp lúc 10:30 sáng”?",
+    "dap_an": [
+      "她上午十点半上课。",
+      "她上课上午十点半。",
+      "她上午上课十点半。",
+      "她十点半上午上课。"
+    ],
+    "giai_thich": "Từ chỉ thời gian đứng trước động từ và buổi đứng trước giờ."
+  },
+  {
+    "muc": 3,
+    "cau_hoi": "Câu nào đúng ngữ pháp: “Chiều nay tôi còn có việc”?",
+    "dap_an": [
+      "下午我还有事。",
+      "我有还事下午。",
+      "我下午有事还。",
+      "还下午我有事。"
+    ],
+    "giai_thich": "Phó từ 还 và từ chỉ thời gian đứng trước động từ: 下午我还有事."
+  },
+  {
+    "muc": 3,
+    "cau_hoi": "Câu nào đúng ngữ pháp: “Em gái rất vui”?",
+    "dap_an": [
+      "妹妹很高兴。",
+      "妹妹高兴很。",
+      "很妹妹高兴。",
+      "高兴妹妹很。"
+    ],
+    "giai_thich": "Phó từ 很 đứng trước tính từ: 很高兴."
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Trợ từ 吧 ở cuối câu có tác dụng gì?",
+    "dap_an": [
+      "Đề nghị, bàn bạc",
+      "Hỏi có/không",
+      "Chỉ sở hữu",
+      "Chỉ số nhiều"
+    ],
+    "giai_thich": "吧 (đọc nhẹ ba) đứng cuối câu để đề nghị, bàn bạc, khuyên bảo hoặc yêu cầu."
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Điền vào chỗ trống: 我们去西安饭店吃晚饭＿＿。 (Chúng ta đi nhà hàng Tây An ăn tối nhé.)",
+    "dap_an": [
+      "吧",
+      "的",
+      "们",
+      "岁"
+    ],
+    "giai_thich": "吧 đặt cuối câu để đưa ra đề nghị."
+  },
+  {
+    "muc": 3,
+    "cau_hoi": "Điền vào chỗ trống: 我们下午两点＿＿吧。 (Chúng ta gặp nhau lúc 2 giờ chiều nhé.)",
+    "dap_an": [
+      "见",
+      "吗",
+      "呢",
+      "们"
+    ],
+    "giai_thich": "见 là động từ “gặp”, 吧 nằm cuối câu để rủ: 两点见吧."
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Điền vào chỗ trống: 我明天下午两点还上课＿＿。 (Nhấn mạnh sự việc xác nhận)",
+    "dap_an": [
+      "呢",
+      "们",
+      "岁",
+      "个"
+    ],
+    "giai_thich": "呢 ở cuối câu trần thuật để xác nhận một sự thật."
+  },
+  {
+    "muc": 3,
+    "cau_hoi": "Trợ từ 呢 trong câu 我明天下午两点还上课呢 có tác dụng gì?",
+    "dap_an": [
+      "Xác nhận, nhấn mạnh sự việc",
+      "Hỏi có/không",
+      "Đề nghị, bàn bạc",
+      "Chỉ số nhiều"
+    ],
+    "giai_thich": "呢 trong bài này đứng cuối câu trần thuật để nhấn mạnh sự việc đã xác nhận."
+  },
+  {
+    "muc": 3,
+    "cau_hoi": "Trong 好的。明天呢？ trợ từ 呢 có nghĩa gì?",
+    "dap_an": [
+      "Hỏi lại: còn ngày mai thì sao?",
+      "Hỏi có hay không",
+      "Đề nghị làm gì đó",
+      "Chỉ số nhiều"
+    ],
+    "giai_thich": "呢 sau danh từ để hỏi lại, giống bài 4: 你呢？"
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Điền vào chỗ trống: 我晚上六点半＿＿。 (Tôi tan làm lúc 6:30 tối.)",
+    "dap_an": [
+      "下班",
+      "医院",
+      "电影",
+      "牛奶"
+    ],
+    "giai_thich": "下班 là động từ “tan làm”."
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Điền vào chỗ trống: 我八点去医院＿＿。 (đi làm)",
+    "dap_an": [
+      "上班",
+      "电影",
+      "牛奶",
+      "手机"
+    ],
+    "giai_thich": "上班 nghĩa là đi làm. 去医院上班 là câu liên động chỉ mục đích."
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Điền vào chỗ trống: 我在＿＿里。 (Tôi ở nhà.)",
+    "dap_an": [
+      "家",
+      "一些",
+      "非常",
+      "怎么"
+    ],
+    "giai_thich": "家里 nghĩa là “ở trong nhà”. 里 sau danh từ nơi chốn đọc nhẹ."
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Điền vào chỗ trống: 你去店里买一些＿＿吧。 (Bạn ra cửa hàng mua ít rau nhé.)",
+    "dap_an": [
+      "菜",
+      "吧",
+      "点",
+      "半"
+    ],
+    "giai_thich": "买 + 一些 + danh từ: 一些菜."
+  },
+  {
+    "muc": 3,
+    "cau_hoi": "Cách đọc chữ 里 trong 家里 và 里边 là gì?",
+    "dap_an": [
+      "家里 đọc nhẹ li, 里边 đọc lǐ thanh 3",
+      "家里 đọc lǐ, 里边 đọc li",
+      "Cả hai đều đọc nhẹ",
+      "Cả hai đều đọc thanh 3"
+    ],
+    "giai_thich": "Sách chú ý: 里 sau danh từ như 家 và 超市 đọc thanh nhẹ, còn trong 里边 đọc thanh 3."
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Điền vào chỗ trống: 她星期天没有＿＿。 (Chủ nhật cô ấy không có tiết.)",
+    "dap_an": [
+      "课",
+      "十二点半",
+      "现在",
+      "见"
+    ],
+    "giai_thich": "没有 + danh từ: 没有课 nghĩa là không có tiết học."
+  },
+  {
+    "muc": 3,
+    "cau_hoi": "Điền vào chỗ trống: 我们中午＿＿下课，下午两点＿＿吧。",
+    "dap_an": [
+      "十二点半，见",
+      "见，十二点半",
+      "现在，课",
+      "医院，见"
+    ],
+    "giai_thich": "十二点半 chỉ giờ tan học, 见吧 là lời hẹn gặp ở cuối câu."
+  },
+  {
+    "muc": 3,
+    "cau_hoi": "Điền vào chỗ trống: 对不起，我＿＿有事呢，你去吧。 (Xin lỗi, bây giờ tôi còn có việc.)",
+    "dap_an": [
+      "现在",
+      "课",
+      "医院",
+      "见"
+    ],
+    "giai_thich": "现在 là từ chỉ thời gian đứng trước động từ 有事."
+  },
+  {
+    "muc": 3,
+    "cau_hoi": "Điền vào chỗ trống: 你今天晚上几点去＿＿上班？ (Tối nay mấy giờ bạn đi làm?)",
+    "dap_an": [
+      "医院",
+      "课",
+      "见",
+      "现在"
+    ],
+    "giai_thich": "去 + nơi chốn + 上班: câu liên động. 医院 là nơi làm việc."
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Theo bài khóa 1, 安妮 nói bây giờ là mấy giờ?",
+    "dap_an": [
+      "早上八点四十",
+      "上午十点十分",
+      "下午两点",
+      "晚上六点半"
+    ],
+    "giai_thich": "安妮 trả lời: 早上八点四十。"
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Theo bài khóa 1, 白家月 có tiết lúc mấy giờ?",
+    "dap_an": [
+      "上午十点十分",
+      "早上八点四十",
+      "下午两点",
+      "晚上六点半"
+    ],
+    "giai_thich": "白家月 nói: 我上午十点十分有课。"
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Theo bài khóa 1, hai người hẹn gặp nhau lúc nào?",
+    "dap_an": [
+      "下午两点",
+      "上午十点十分",
+      "早上八点四十",
+      "晚上六点半"
+    ],
+    "giai_thich": "安妮 nói: 我们下午两点见吧。"
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Theo bài khóa 2, buổi chiều 李文 muốn đi đâu?",
+    "dap_an": [
+      "电影院",
+      "超市",
+      "西安饭店",
+      "医院"
+    ],
+    "giai_thich": "李文 nói: 下午我想去电影院看电影。"
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Theo bài khóa 2, vì sao 白家月 chiều nay không đi?",
+    "dap_an": [
+      "Còn có việc",
+      "Phải đi làm",
+      "Đang ở nhà",
+      "Không thích xem phim"
+    ],
+    "giai_thich": "白家月 nói: 我不想去，下午还有事。"
+  },
+  {
+    "muc": 3,
+    "cau_hoi": "Theo bài khóa 2, ngày mai 白家月 mấy giờ tan học?",
+    "dap_an": [
+      "四点半",
+      "两点半",
+      "四点",
+      "五点"
+    ],
+    "giai_thich": "白家月 nói: 我明天下午两点还上课呢，四点半下课。"
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Theo bài khóa 3, 刘明 đang ở đâu?",
+    "dap_an": [
+      "在家里",
+      "在医院",
+      "在超市",
+      "在店里"
+    ],
+    "giai_thich": "刘明 trả lời 你在哪儿呢？ bằng 我在家里呢。"
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Theo bài khóa 3, 王一雪 mấy giờ tan làm?",
+    "dap_an": [
+      "晚上六点半",
+      "晚上六点",
+      "晚上五点",
+      "晚上八点"
+    ],
+    "giai_thich": "王一雪 nói: 我晚上六点半下班。"
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Theo bài khóa 3, 刘明 mấy giờ đi làm ở bệnh viện?",
+    "dap_an": [
+      "八点",
+      "六点半",
+      "十点",
+      "五点"
+    ],
+    "giai_thich": "刘明 nói: 我八点去医院上班。"
+  },
+  {
+    "muc": 3,
+    "cau_hoi": "Theo bài khóa 3, bao lâu sau thì 刘明 đi mua rau?",
+    "dap_an": [
+      "十分钟后",
+      "一个小时后",
+      "明天",
+      "晚上"
+    ],
+    "giai_thich": "刘明 nói: 我十分钟后去。 十分钟后 nghĩa là sau 10 phút."
+  }
+]
