@@ -64,5 +64,236 @@
       "我是两个哥哥。"
     ],
     "giai_thich": "Thứ tự: 有 + số từ + lượng từ + danh từ: 有两个哥哥."
+  },
+  {
+    "muc": 1,
+    "cau_hoi": "Câu 她有多少个学生？ có nghĩa là gì?",
+    "dap_an": [
+      "Cô ấy có bao nhiêu học sinh?",
+      "Cô ấy có mấy giáo viên?",
+      "Cô ấy bao nhiêu tuổi?",
+      "Cô ấy có học sinh không?"
+    ],
+    "giai_thich": "多少 hỏi số lượng, 个 là lượng từ, 学生 là học sinh."
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Điền vào chỗ trống: 王一飞老师有＿＿个学生。 (Cô có 20 học sinh.)",
+    "dap_an": [
+      "二十",
+      "十二",
+      "两",
+      "二百"
+    ],
+    "giai_thich": "二十 là 20, 十二 là 12."
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Điền vào chỗ trống: 您女儿今年多＿＿？ (Con gái bạn năm nay bao nhiêu tuổi?)",
+    "dap_an": [
+      "大",
+      "少",
+      "高",
+      "好"
+    ],
+    "giai_thich": "多大 dùng để hỏi tuổi, thường với người từ 10 tuổi trở lên."
+  },
+  {
+    "muc": 3,
+    "cau_hoi": "Hỏi tuổi trẻ em dưới 10 tuổi thường dùng cách nào?",
+    "dap_an": [
+      "几岁",
+      "多大",
+      "多少",
+      "几个"
+    ],
+    "giai_thich": "Dưới 10 tuổi hỏi 几岁？ Từ 10 tuổi trở lên thường hỏi 多大？"
+  },
+  {
+    "muc": 3,
+    "cau_hoi": "Hỏi tuổi người từ 10 tuổi trở lên thường dùng cách nào?",
+    "dap_an": [
+      "多大",
+      "几岁",
+      "几个",
+      "多少个"
+    ],
+    "giai_thich": "Từ 10 tuổi trở lên thường không hỏi 几岁 mà hỏi 多大."
+  },
+  {
+    "muc": 3,
+    "cau_hoi": "Điền vào chỗ trống: 我有＿＿个姐姐。 (hai người chị)",
+    "dap_an": [
+      "两",
+      "二",
+      "一二",
+      "双"
+    ],
+    "giai_thich": "Trước lượng từ số 2 viết và đọc là 两 (liǎng): 两个姐姐."
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Số 2 đứng trước lượng từ đọc là gì?",
+    "dap_an": [
+      "liǎng",
+      "èr",
+      "yī",
+      "sān"
+    ],
+    "giai_thich": "Trước lượng từ dùng 两 (liǎng): 两个人, 两口人. 二 (èr) dùng trong số thứ tự như 第二."
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Số 22 đọc là gì?",
+    "dap_an": [
+      "二十二",
+      "两十二",
+      "二二十",
+      "两十两"
+    ],
+    "giai_thich": "Trong số đếm, 二 dùng ở hàng chục và hàng đơn vị: 二十二."
+  },
+  {
+    "muc": 3,
+    "cau_hoi": "Số 208 đọc là gì?",
+    "dap_an": [
+      "二百零八",
+      "二百八",
+      "二零八",
+      "两百八十"
+    ],
+    "giai_thich": "Khi có số 0 ở giữa phải đọc 零: 二百零八."
+  },
+  {
+    "muc": 3,
+    "cau_hoi": "Số 1528 đọc là gì?",
+    "dap_an": [
+      "一千五百二十八",
+      "一千五二八",
+      "一千五百零二十八",
+      "一五二八千"
+    ],
+    "giai_thich": "1528 đọc là 一千五百二十八."
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Số 999 đọc là gì?",
+    "dap_an": [
+      "九百九十九",
+      "九九九百",
+      "九十九百九",
+      "九百十九九"
+    ],
+    "giai_thich": "Đọc từ hàng trăm: 九百, sau đó 九十九."
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Có người hỏi 你家有几口人？ Câu trả lời nào đúng?",
+    "dap_an": [
+      "我家有四口人。",
+      "我有四岁。",
+      "我家四个口。",
+      "我家叫四人。"
+    ],
+    "giai_thich": "Trả lời: 我家有 + số + 口人."
+  },
+  {
+    "muc": 3,
+    "cau_hoi": "Câu nào nghĩa “Nhà tôi có 3 người, còn nhà bạn?”",
+    "dap_an": [
+      "我家有三口人，你家呢？",
+      "我家有三个人，你呢家？",
+      "我家三有口人，你家呢？",
+      "呢你家，我家有三口人？"
+    ],
+    "giai_thich": "Cấu trúc A……，B呢？ hỏi lại về tình huống vừa nói."
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Điền vào chỗ trống: 我＿＿有孩子。 (Tôi không có con.)",
+    "dap_an": [
+      "没",
+      "不",
+      "吗",
+      "呢"
+    ],
+    "giai_thich": "Phủ định của 有 là 没有 hoặc 没, không dùng 不有."
+  },
+  {
+    "muc": 3,
+    "cau_hoi": "Có người hỏi 你有哥哥吗？ Câu trả lời “không có” nào đúng?",
+    "dap_an": [
+      "我没有哥哥。",
+      "我不有哥哥。",
+      "我没哥哥有。",
+      "我哥哥没有的。"
+    ],
+    "giai_thich": "没有 đặt trước danh từ: 我没有哥哥。"
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Đọc đoạn hội thoại: 「王一雪：你家有几口人？／杨同乐：我家有四口人，爸爸、妈妈、妹妹和我。」 Hỏi: ngoài bố mẹ và 杨同乐, nhà anh còn ai?",
+    "dap_an": [
+      "妹妹",
+      "姐姐",
+      "哥哥",
+      "弟弟"
+    ],
+    "giai_thich": "Nhà 杨同乐 có 4 người: 爸爸、妈妈、妹妹和我."
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Đọc đoạn hội thoại: 「王一雪：你家有几口人？／杨同乐：我家有四口人，爸爸、妈妈、妹妹和我。」 Hỏi: nhà 杨同乐 có mấy người?",
+    "dap_an": [
+      "四口人",
+      "两口人",
+      "五口人",
+      "三口人"
+    ],
+    "giai_thich": "杨同乐 nói: 我家有四口人。"
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Đọc đoạn hội thoại: 「杨同乐：您儿子几岁？／王一雪：他今年五岁。」 Hỏi: con trai 王一雪 năm nay mấy tuổi?",
+    "dap_an": [
+      "五岁",
+      "十二岁",
+      "十五岁",
+      "二十岁"
+    ],
+    "giai_thich": "王一雪 nói: 他今年五岁。"
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Đọc đoạn hội thoại: 「杨同乐：您女儿多大？／王一雪：她今年十二。」 Hỏi: con gái 王一雪 năm nay mấy tuổi?",
+    "dap_an": [
+      "十二岁",
+      "五岁",
+      "二十岁",
+      "二岁"
+    ],
+    "giai_thich": "王一雪 nói: 她今年十二。"
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Trong 我叫白家月，你呢？ chữ 呢 có tác dụng gì?",
+    "dap_an": [
+      "Hỏi lại: còn bạn thì sao?",
+      "Hỏi có hay không",
+      "Hỏi nơi chốn",
+      "Hỏi tuổi"
+    ],
+    "giai_thich": "呢 ở cuối câu để hỏi lại về tình huống đã nhắc ở câu trước."
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Đọc đoạn hội thoại: 「杨同乐：这是您儿子吗？／王一雪：是的。我有两个孩子，一个儿子，一个女儿。」 Hỏi: 王一雪 có mấy con trai, mấy con gái?",
+    "dap_an": [
+      "Một con trai và một con gái",
+      "Hai con trai",
+      "Hai con gái",
+      "Ba người con"
+    ],
+    "giai_thich": "一个儿子，一个女儿."
   }
 ]

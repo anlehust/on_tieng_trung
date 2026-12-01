@@ -20,5 +20,93 @@
       "吗"
     ],
     "giai_thich": "们 là hậu tố số nhiều: 学生们 = các học sinh."
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Khi chào người lớn tuổi hoặc người đáng kính, nên dùng đại từ nào?",
+    "dap_an": [
+      "您",
+      "你",
+      "你们",
+      "我们"
+    ],
+    "giai_thich": "您 là cách nói kính trọng của 你, dùng với người lớn tuổi hoặc người đáng kính: 老师，您好！"
+  },
+  {
+    "muc": 1,
+    "cau_hoi": "Đại từ nào có nghĩa “các bạn” (số nhiều)?",
+    "dap_an": [
+      "你们",
+      "你",
+      "您",
+      "我"
+    ],
+    "giai_thich": "们 thêm vào sau đại từ để chỉ số nhiều: 你 → 你们."
+  },
+  {
+    "muc": 1,
+    "cau_hoi": "Thầy cô chào cả lớp lúc bắt đầu buổi học, nói câu nào?",
+    "dap_an": [
+      "大家好！",
+      "再见！",
+      "谢谢！",
+      "不客气！"
+    ],
+    "giai_thich": "大家好 nghĩa là “chào mọi người”. 再见 dùng khi chia tay."
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Khi chia tay cả lớp, thầy cô nói câu nào?",
+    "dap_an": [
+      "同学们，再见！",
+      "同学们，谢谢！",
+      "同学们，不客气！",
+      "同学们，对不起！"
+    ],
+    "giai_thich": "再见 nghĩa là tạm biệt. 同学们 là “các bạn học”."
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Học sinh chào thầy cô bằng 老师，您好！ vì sao dùng 您?",
+    "dap_an": [
+      "Thể hiện sự kính trọng",
+      "Vì có nhiều người",
+      "Vì đang hỏi một câu",
+      "Vì đang xin lỗi"
+    ],
+    "giai_thich": "您 là đại từ kính trọng, dùng với người lớn tuổi hoặc người đáng kính."
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "AI小语 chào cô giáo họ Vương như thế nào?",
+    "dap_an": [
+      "王老师，你好！",
+      "王老师，再见！",
+      "王老师，谢谢！",
+      "王老师，不客气！"
+    ],
+    "giai_thich": "Gọi người được chào trước, sau đó nói 你好: 王老师，你好！"
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Thầy nói “同学们，再见！”. Học sinh đáp lại thế nào?",
+    "dap_an": [
+      "老师，再见！",
+      "不客气！",
+      "没关系！",
+      "认识你！"
+    ],
+    "giai_thich": "再见 được đáp lại bằng 再见."
+  },
+  {
+    "muc": 3,
+    "cau_hoi": "Câu nào đúng khi chào “các bạn” (nhiều người)?",
+    "dap_an": [
+      "你们好！",
+      "你好们！",
+      "们你好！",
+      "好你们！"
+    ],
+    "giai_thich": "们 gắn ngay sau 你: 你们, sau đó mới đến 好."
   }
 ]

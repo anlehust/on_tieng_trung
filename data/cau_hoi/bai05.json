@@ -185,5 +185,214 @@
       "电脑"
     ],
     "giai_thich": "喜欢 là động từ và có thể mang tân ngữ 它. 好看 và 新 là tính từ nên không đi với tân ngữ."
+  },
+  {
+    "muc": 1,
+    "cau_hoi": "Chữ nào nghĩa là “tháng Năm”?",
+    "dap_an": [
+      "五月",
+      "五号",
+      "五日",
+      "星期五"
+    ],
+    "giai_thich": "月 là tháng, 五月 là tháng Năm. 星期五 là thứ Sáu."
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Tháng 12 đọc là gì?",
+    "dap_an": [
+      "十二月",
+      "二十月",
+      "十月二",
+      "一二月"
+    ],
+    "giai_thich": "Tháng 12 gồm 十二 + 月 = 十二月."
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Tháng 10 đọc là gì?",
+    "dap_an": [
+      "十月",
+      "一月",
+      "十一月",
+      "二十月"
+    ],
+    "giai_thich": "十月 là tháng 10, 十一月 là tháng 11."
+  },
+  {
+    "muc": 1,
+    "cau_hoi": "Thứ Ba trong tiếng Trung là gì?",
+    "dap_an": [
+      "星期二",
+      "星期三",
+      "星期一",
+      "星期六"
+    ],
+    "giai_thich": "Thứ trong tuần = 星期 + số: 星期一 (thứ Hai), 星期二 (thứ Ba)…"
+  },
+  {
+    "muc": 1,
+    "cau_hoi": "Thứ Năm trong tiếng Trung là gì?",
+    "dap_an": [
+      "星期四",
+      "星期五",
+      "星期三",
+      "星期日"
+    ],
+    "giai_thich": "星期四 là thứ Năm."
+  },
+  {
+    "muc": 3,
+    "cau_hoi": "Câu nào viết đúng “ngày 22 tháng 5 năm 2025”?",
+    "dap_an": [
+      "2025年5月22号",
+      "22号5月2025年",
+      "5月22号2025年",
+      "2025年22号5月"
+    ],
+    "giai_thich": "Thứ tự: 年 → 月 → 日/号."
+  },
+  {
+    "muc": 3,
+    "cau_hoi": "Điền vào chỗ trống: 今天是2025年5月1号，＿＿。 (Hôm nay là thứ Năm)",
+    "dap_an": [
+      "星期四",
+      "星期五",
+      "星期三",
+      "星期六"
+    ],
+    "giai_thich": "Theo lịch trong sách, ngày 1 tháng 5 năm 2025 là thứ Năm: 星期四."
+  },
+  {
+    "muc": 3,
+    "cau_hoi": "Biết ngày 7 tháng 9 năm 2025 là Chủ nhật. Câu nào nói đúng “Hôm nay là 7/9, Chủ nhật”?",
+    "dap_an": [
+      "今天9月7号，星期日。",
+      "今天7号9月，星期日。",
+      "星期日，9月，今天7号。",
+      "今天星期日，7号9月。"
+    ],
+    "giai_thich": "Thứ tự đúng: 月 → 号 → 星期, ví dụ 今天9月7号，星期日。"
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Điền vào chỗ trống: 今天＿＿。 (Hôm nay là ngày 22 tháng 6)",
+    "dap_an": [
+      "6月22号",
+      "很",
+      "吗",
+      "会"
+    ],
+    "giai_thich": "今天 + ngày tháng: câu vị ngữ danh từ, không cần 是."
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Đọc đoạn hội thoại: 「王一雪：你会做饭吗？／杨同乐：我会做。」 Hỏi: 杨同乐 có biết nấu cơm không?",
+    "dap_an": [
+      "会",
+      "不会",
+      "不想",
+      "没有"
+    ],
+    "giai_thich": "杨同乐 nói: 我会做。"
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Đọc đoạn hội thoại: 「杨同乐：我会做面条儿、饺子，也会做一些菜。星期天我也做饭。」 Hỏi: 杨同乐 nấu cơm vào ngày nào?",
+    "dap_an": [
+      "星期天",
+      "星期三",
+      "星期六",
+      "星期一"
+    ],
+    "giai_thich": "杨同乐 nói: 星期天我也做饭。"
+  },
+  {
+    "muc": 3,
+    "cau_hoi": "Đọc đoạn hội thoại: 「王一雪：你会做什么？／杨同乐：我会做面条儿、饺子，也会做一些菜。」 Hỏi: 杨同乐 biết làm những món nào?",
+    "dap_an": [
+      "面条儿、饺子和一些菜",
+      "米饭和牛奶",
+      "包子和饺子",
+      "只会做饺子"
+    ],
+    "giai_thich": "杨同乐 nói: 我会做面条儿、饺子，也会做一些菜。"
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Đọc đoạn hội thoại: 「王一雪：这是你的新电脑吗？／杨同乐：是的，是我的新电脑。」 Hỏi: 杨同乐 có gì mới?",
+    "dap_an": [
+      "新电脑",
+      "新朋友",
+      "新老师",
+      "新课"
+    ],
+    "giai_thich": "杨同乐 nói: 是我的新电脑。"
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Đọc đoạn hội thoại: 「王一雪：真好看！／杨同乐：我也很喜欢它。」 Hỏi: 杨同乐 có thích máy tính mới không?",
+    "dap_an": [
+      "喜欢",
+      "不喜欢",
+      "不想",
+      "没有"
+    ],
+    "giai_thich": "杨同乐 nói: 我也很喜欢它。"
+  },
+  {
+    "muc": 3,
+    "cau_hoi": "Đọc đoạn hội thoại: 「王一雪：这是你的新电脑吗？／杨同乐：是的，是我的新电脑。／王一雪：真好看！／杨同乐：我也很喜欢它。」 Hỏi: chữ 它 trong câu cuối chỉ cái gì?",
+    "dap_an": [
+      "新电脑",
+      "杨同乐",
+      "王一雪",
+      "星期天"
+    ],
+    "giai_thich": "它 thay cho 新电脑 (máy tính mới) ở câu trước."
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Đọc đoạn hội thoại: 「王一雪：星期几？／刘明：星期日。今天我休息。」 Hỏi: hôm nay 刘明 làm gì?",
+    "dap_an": [
+      "休息",
+      "上班",
+      "上课",
+      "做饭"
+    ],
+    "giai_thich": "刘明 nói 今天我休息, nghĩa là hôm nay anh ấy nghỉ."
+  },
+  {
+    "muc": 3,
+    "cau_hoi": "Câu nào là câu vị ngữ danh từ?",
+    "dap_an": [
+      "今天星期四。",
+      "我会做饭。",
+      "我喜欢它。",
+      "你好吗？"
+    ],
+    "giai_thich": "Vị ngữ danh từ: vị ngữ chỉ gồm danh từ, ví dụ 星期四. Không cần 是."
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Câu vị ngữ danh từ thường dùng để biểu thị điều gì?",
+    "dap_an": [
+      "Thời gian, ngày tháng, tuổi",
+      "Hành động",
+      "Cảm xúc",
+      "Phủ định"
+    ],
+    "giai_thich": "Vị ngữ danh từ thường chỉ thời gian, ngày tháng, tuổi."
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Điền vào chỗ trống: 我妹妹12＿＿。 (Em gái tôi 12 tuổi.)",
+    "dap_an": [
+      "岁",
+      "号",
+      "点",
+      "月"
+    ],
+    "giai_thich": "岁 là lượng từ chỉ tuổi."
   }
 ]

@@ -34,7 +34,7 @@
   },
   {
     "muc": 2,
-    "cau_hoi": "Theo bài khóa 1, 李文 hỏi 白家月 điều gì?",
+    "cau_hoi": "Đọc đoạn hội thoại: 「李文：家月，你的手机号是多少？」 Hỏi: 李文 hỏi 白家月 điều gì?",
     "dap_an": [
       "Số điện thoại di động",
       "Ngày sinh",
@@ -265,7 +265,7 @@
   },
   {
     "muc": 2,
-    "cau_hoi": "Theo bài khóa 2, 白家月 muốn đi siêu thị vào lúc nào?",
+    "cau_hoi": "Đọc đoạn hội thoại: 「陈天中：家月，明天你去哪儿？／白家月：我想去超市买东西。」 Hỏi: 白家月 muốn đi siêu thị vào lúc nào?",
     "dap_an": [
       "明天",
       "今天",
@@ -276,7 +276,7 @@
   },
   {
     "muc": 2,
-    "cau_hoi": "Theo bài khóa 2, 白家月 muốn mua gì?",
+    "cau_hoi": "Đọc đoạn hội thoại: 「陈天中：你去超市买什么？／白家月：我想买些牛奶。」 Hỏi: 白家月 muốn mua gì?",
     "dap_an": [
       "牛奶",
       "面条儿",
@@ -287,7 +287,7 @@
   },
   {
     "muc": 2,
-    "cau_hoi": "Theo bài khóa 3, cả nhà 王一雪 muốn đến nhà hàng Tây An để làm gì?",
+    "cau_hoi": "Đọc đoạn hội thoại: 「王一雪：星期天我们去哪儿吃晚饭？／刘明：我还想去西安饭店。」 Hỏi: cả nhà muốn đến nhà hàng Tây An để làm gì?",
     "dap_an": [
       "吃晚饭",
       "吃早饭",
@@ -298,7 +298,7 @@
   },
   {
     "muc": 2,
-    "cau_hoi": "Theo bài khóa 3, 刘小明 không muốn ăn gì?",
+    "cau_hoi": "Đọc đoạn hội thoại: 「刘小明：妈妈，我想吃米饭，不想吃包子。」 Hỏi: 刘小明 không muốn ăn gì?",
     "dap_an": [
       "包子",
       "米饭",
@@ -309,7 +309,7 @@
   },
   {
     "muc": 2,
-    "cau_hoi": "Theo bài khóa 3, họ đi đến nhà hàng Tây An bằng cách nào?",
+    "cau_hoi": "Đọc đoạn hội thoại: 「王一雪：我们怎么去？／刘明：坐出租车去。」 Hỏi: họ đi đến nhà hàng bằng cách nào?",
     "dap_an": [
       "Đi taxi",
       "Đi bộ",
@@ -320,13 +320,13 @@
   },
   {
     "muc": 3,
-    "cau_hoi": "Theo bài khóa 3, bánh bao ở nhà hàng Tây An thế nào?",
+    "cau_hoi": "Đọc đoạn hội thoại: 「刘小雪：那边的包子非常好吃，我想吃包子。」 Hỏi: 刘小雪 muốn ăn gì và vì sao?",
     "dap_an": [
-      "Rất ngon",
-      "Không ngon",
-      "Rất đắt",
-      "Rất ít"
+      "Muốn ăn bánh bao vì rất ngon",
+      "Muốn ăn cơm vì rất ngon",
+      "Muốn ăn bánh bao vì rẻ",
+      "Không muốn ăn bánh bao"
     ],
-    "giai_thich": "刘小雪 nói: 那边的包子非常好吃。"
+    "giai_thich": "刘小雪 nói 那边的包子非常好吃，我想吃包子 (bánh bao ở đó rất ngon, tôi muốn ăn bánh bao)."
   }
 ]

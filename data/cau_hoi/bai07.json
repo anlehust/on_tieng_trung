@@ -298,7 +298,7 @@
   },
   {
     "muc": 2,
-    "cau_hoi": "Theo bài khóa 1, 安妮 nói bây giờ là mấy giờ?",
+    "cau_hoi": "Đọc đoạn hội thoại: 「白家月：现在几点？／安妮：早上八点四十。」 Hỏi: 安妮 nói bây giờ là mấy giờ?",
     "dap_an": [
       "早上八点四十",
       "上午十点十分",
@@ -309,7 +309,7 @@
   },
   {
     "muc": 2,
-    "cau_hoi": "Theo bài khóa 1, 白家月 có tiết lúc mấy giờ?",
+    "cau_hoi": "Đọc đoạn hội thoại: 「白家月：我上午十点十分有课。」 Hỏi: 白家月 có tiết lúc mấy giờ?",
     "dap_an": [
       "上午十点十分",
       "早上八点四十",
@@ -320,7 +320,7 @@
   },
   {
     "muc": 2,
-    "cau_hoi": "Theo bài khóa 1, hai người hẹn gặp nhau lúc nào?",
+    "cau_hoi": "Đọc đoạn hội thoại: 「安妮：好的，我们下午两点见吧。」 Hỏi: hai người hẹn gặp nhau lúc nào?",
     "dap_an": [
       "下午两点",
       "上午十点十分",
@@ -331,7 +331,7 @@
   },
   {
     "muc": 2,
-    "cau_hoi": "Theo bài khóa 2, buổi chiều 李文 muốn đi đâu?",
+    "cau_hoi": "Đọc đoạn hội thoại: 「李文：下午我想去电影院看电影，你去吗？」 Hỏi: buổi chiều 李文 muốn đi đâu?",
     "dap_an": [
       "电影院",
       "超市",
@@ -342,7 +342,7 @@
   },
   {
     "muc": 2,
-    "cau_hoi": "Theo bài khóa 2, vì sao 白家月 chiều nay không đi?",
+    "cau_hoi": "Đọc đoạn hội thoại: 「白家月：我不想去，下午还有事。」 Hỏi: vì sao 白家月 chiều nay không đi?",
     "dap_an": [
       "Còn có việc",
       "Phải đi làm",
@@ -353,7 +353,7 @@
   },
   {
     "muc": 3,
-    "cau_hoi": "Theo bài khóa 2, ngày mai 白家月 mấy giờ tan học?",
+    "cau_hoi": "Đọc đoạn hội thoại: 「白家月：我明天下午两点还上课呢，四点半下课。」 Hỏi: ngày mai 白家月 mấy giờ tan học?",
     "dap_an": [
       "四点半",
       "两点半",
@@ -364,7 +364,7 @@
   },
   {
     "muc": 2,
-    "cau_hoi": "Theo bài khóa 3, 刘明 đang ở đâu?",
+    "cau_hoi": "Đọc đoạn hội thoại: 「王一雪：喂，你在哪儿呢？／刘明：我在家里呢。」 Hỏi: 刘明 đang ở đâu?",
     "dap_an": [
       "在家里",
       "在医院",
@@ -375,7 +375,7 @@
   },
   {
     "muc": 2,
-    "cau_hoi": "Theo bài khóa 3, 王一雪 mấy giờ tan làm?",
+    "cau_hoi": "Đọc đoạn hội thoại: 「王一雪：我晚上六点半下班。」 Hỏi: 王一雪 mấy giờ tan làm?",
     "dap_an": [
       "晚上六点半",
       "晚上六点",
@@ -386,7 +386,7 @@
   },
   {
     "muc": 2,
-    "cau_hoi": "Theo bài khóa 3, 刘明 mấy giờ đi làm ở bệnh viện?",
+    "cau_hoi": "Đọc đoạn hội thoại: 「刘明：我八点去医院上班。」 Hỏi: 刘明 mấy giờ đi làm ở bệnh viện?",
     "dap_an": [
       "八点",
       "六点半",
@@ -397,7 +397,7 @@
   },
   {
     "muc": 3,
-    "cau_hoi": "Theo bài khóa 3, bao lâu sau thì 刘明 đi mua rau?",
+    "cau_hoi": "Đọc đoạn hội thoại: 「王一雪：你去店里买些菜吧。／刘明：好，我十分钟后去。」 Hỏi: bao lâu sau thì 刘明 đi mua rau?",
     "dap_an": [
       "十分钟后",
       "一个小时后",

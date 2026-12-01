@@ -42,5 +42,192 @@
       "我"
     ],
     "giai_thich": "她 (cô ấy) dùng cho nữ, 他 (anh ấy) dùng cho nam. Hai chữ đọc giống nhau: tā."
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Điền vào chỗ trống: 你工作忙＿＿？ (Công việc của bạn có bận không?)",
+    "dap_an": [
+      "吗",
+      "谁",
+      "们",
+      "的"
+    ],
+    "giai_thich": "吗 đặt cuối câu để tạo câu hỏi có/không: 你工作忙吗？"
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Điền vào chỗ trống: 我很＿＿你们。 (Tôi rất nhớ các bạn.)",
+    "dap_an": [
+      "想",
+      "是",
+      "叫",
+      "有"
+    ],
+    "giai_thich": "想 là động từ “nhớ”: 我很想你们。"
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Điền vào chỗ trống: 她是＿＿？ 她是陈天中的女朋友。",
+    "dap_an": [
+      "谁",
+      "哪",
+      "几",
+      "吗"
+    ],
+    "giai_thich": "谁 hỏi người. Câu trả lời cho biết cô ấy là bạn gái của 陈天中."
+  },
+  {
+    "muc": 3,
+    "cau_hoi": "Câu nào nghĩa “Giáo viên của tôi không phải người Pháp”?",
+    "dap_an": [
+      "我老师不是法国人。",
+      "我老师没是法国人。",
+      "我老师是不法国人。",
+      "我老师不法国人是。"
+    ],
+    "giai_thich": "Phủ định của 是 là 不是: 不是法国人. Sau 我 và trước 老师 có thể bỏ 的 vì 老师 là người."
+  },
+  {
+    "muc": 3,
+    "cau_hoi": "Cụm nào đúng nghĩa “giáo viên tiếng Trung của Bạch Gia Nguyệt”?",
+    "dap_an": [
+      "白家月的中文老师",
+      "白家月中文的老师",
+      "中文老师的白家月",
+      "白家月老师的中文"
+    ],
+    "giai_thich": "的 đặt giữa định ngữ (白家月) và danh từ trung tâm (中文老师)."
+  },
+  {
+    "muc": 3,
+    "cau_hoi": "Khi nào có thể bỏ 的?",
+    "dap_an": [
+      "Trước 的 là đại từ nhân xưng, sau 的 là từ chỉ quan hệ thân thuộc hoặc người",
+      "Trước 的 là danh từ chỉ nơi chốn",
+      "Sau 的 là tính từ",
+      "Khi 的 đứng ở cuối câu"
+    ],
+    "giai_thich": "Ví dụ 我老师, 你同学, 我妈妈 không cần 的."
+  },
+  {
+    "muc": 3,
+    "cau_hoi": "Câu nào đúng: “Bạn cũng rất bận phải không?”",
+    "dap_an": [
+      "你也很忙吗？",
+      "你很也忙吗？",
+      "你忙也很吗？",
+      "吗你也很忙？"
+    ],
+    "giai_thich": "Thứ tự: chủ ngữ + 也 + 很 + tính từ + 吗."
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Có người hỏi 你是他的中文老师吗？ Câu trả lời nào là “đúng vậy”?",
+    "dap_an": [
+      "是的，我是他的中文老师。",
+      "不客气。",
+      "对不起。",
+      "我叫李文。"
+    ],
+    "giai_thich": "是的 nghĩa là “đúng vậy”, rồi lặp lại câu."
+  },
+  {
+    "muc": 1,
+    "cau_hoi": "Chữ 谁 ngoài shéi còn có cách đọc nào khác?",
+    "dap_an": [
+      "shuí",
+      "shéi",
+      "shuǐ",
+      "shěi"
+    ],
+    "giai_thich": "Sách ghi chú: 谁 cũng đọc là shuí."
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Điền vào chỗ trống: ＿＿，一飞！ (Alo, Nhất Phi!)",
+    "dap_an": [
+      "喂",
+      "吗",
+      "的",
+      "们"
+    ],
+    "giai_thich": "喂 là thán từ dùng để gọi hoặc mở đầu cuộc gọi điện thoại."
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Có người nói 我们很想你。 Bạn đáp thế nào?",
+    "dap_an": [
+      "我也想你们。",
+      "不客气。",
+      "没关系。",
+      "再见。"
+    ],
+    "giai_thich": "Đáp lại bằng 我也想你们 (tôi cũng nhớ các bạn)."
+  },
+  {
+    "muc": 3,
+    "cau_hoi": "我不太忙 có nghĩa là gì?",
+    "dap_an": [
+      "Tôi không bận lắm",
+      "Tôi rất bận",
+      "Tôi hoàn toàn không bận",
+      "Tôi bận hơn bạn"
+    ],
+    "giai_thich": "不太 + tính từ nghĩa là “không … lắm”."
+  },
+  {
+    "muc": 1,
+    "cau_hoi": "Chữ nào nghĩa là số 40?",
+    "dap_an": [
+      "四十",
+      "十四",
+      "四四",
+      "十十"
+    ],
+    "giai_thich": "四十 là 40, 十四 là 14. Bài vè: 十四是十四，四十是四十。"
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Có người hỏi 这是谁？ Câu trả lời nào phù hợp?",
+    "dap_an": [
+      "这是我女朋友。",
+      "这是我老师。",
+      "我是学生。",
+      "没关系。"
+    ],
+    "giai_thich": "Trả lời cho 这是谁？ là 这是 + người. Trong bài khóa là 这是我女朋友。"
+  },
+  {
+    "muc": 2,
+    "cau_hoi": "Đọc đoạn hội thoại: 「安妮：你女朋友是哪国人？／陈天中：她也是泰国人。」 Hỏi: câu “她也是泰国人” cho biết 陈天中 là người nước nào?",
+    "dap_an": [
+      "泰国人",
+      "中国人",
+      "法国人",
+      "美国人"
+    ],
+    "giai_thich": "她也是泰国人 nghĩa là cô ấy cũng là người Thái, nên 陈天中 cũng là người Thái."
+  },
+  {
+    "muc": 3,
+    "cau_hoi": "Có người hỏi 你女朋友是哪国人？ Câu trả lời nào đúng ngữ pháp?",
+    "dap_an": [
+      "她也是泰国人。",
+      "她叫泰国。",
+      "她是泰国。",
+      "她不是谁。"
+    ],
+    "giai_thich": "Quốc tịch trả lời bằng 是 + 国 + 人. 也 đứng trước 是."
+  },
+  {
+    "muc": 3,
+    "cau_hoi": "Điền vào chỗ trống: 他是泰国人，他女朋友＿＿是泰国人。",
+    "dap_an": [
+      "也",
+      "很",
+      "吗",
+      "们"
+    ],
+    "giai_thich": "也 (cũng) đứng trước động từ 是: 也是泰国人。"
   }
 ]
